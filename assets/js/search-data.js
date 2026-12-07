@@ -457,7 +457,7 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/morteza.sadat", "_blank");
+          window.open("https://www.linkedin.com/in/mortezasadat", "_blank");
         },
       },{
         id: 'social-scholar',
